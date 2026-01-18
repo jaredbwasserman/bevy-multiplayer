@@ -11,6 +11,13 @@ rand = "0.8.5"
 renet = "0.0.15"
 serde = "1.0.203"
 
+[profile.dev]
+opt-level = 1
+incremental = true
+
+[profile.dev.package."*"]
+opt-level = 3
+
 [[bin]]
 name = "server"
 path = "src/server/main.rs"
