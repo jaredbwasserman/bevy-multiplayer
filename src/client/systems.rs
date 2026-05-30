@@ -82,14 +82,14 @@ pub fn update_player_movement_system(
         let mut delta_position = Vec3::new(0.0, 0.0, 0.0);
 
         match event.key_code {
-            KeyCode::KeyW => delta_position.z += 0.1,
-            KeyCode::KeyS => delta_position.z -= 0.1,
+            KeyCode::KeyW => delta_position.z -= 0.1,
+            KeyCode::KeyS => delta_position.z += 0.1,
             KeyCode::KeyA => delta_position.x -= 0.1,
             KeyCode::KeyD => delta_position.x += 0.1,
             _ => {}
         }
 
-        let new_position = transform.translation + delta_position;
+        let new_position = transform.translation + delta_position.normalize();
         transform.translation = new_position;
     }
 }

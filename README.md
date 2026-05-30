@@ -44,3 +44,9 @@ cargo run --release --bin client
 ## License
 
 This project is licensed under the MIT license. For more information, please refer to the [LICENSE](https://github.com/CuddlyBunion341/bevy-multiplayer/blob/main/LICENSE) file.
+
+## TODO
+1. Fix the compile errors from `cargo build --bin client`
+2. Handle disconnects (pretty sure this is not handled yet)
+3. Why is movement so slow... (even for self)?
+4. UDP has non-deterministic ordering, so what if an earlier position arrives after a later one?
